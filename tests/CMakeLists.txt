@@ -1,0 +1,4 @@
+add_executable(memory_resource_test memory_resource_test.cpp)
+target_link_libraries(memory_resource_test gtest gtest_main memory_resource_lib)
+include(GoogleTest)
+gtest_discover_tests(memory_resource_test)
